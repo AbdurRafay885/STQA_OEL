@@ -1,0 +1,5 @@
+test_id,quantity,expected
+Q1,-1,rejected
+Q2,0,rejected
+Q3,1,accepted
+Q4,2,accepted

@@ -1,0 +1,4 @@
+test_id,term,expected_count,expected_heading
+S1,top,14,SEARCHED PRODUCTS
+S2,jeans,3,SEARCHED PRODUCTS
+S3,xqzv,0,SEARCHED PRODUCTS
